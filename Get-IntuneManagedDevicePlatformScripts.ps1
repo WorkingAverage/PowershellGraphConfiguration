@@ -9,7 +9,7 @@ https://learn.microsoft.com/en-us/graph/api/intune-shared-devicemanagementscript
 .EXAMPLE
 	Get-IntuneManagedDevicePlatformScripts
 	Returns the different scripts that are available on Intune
-
+.EXAMPLE
 	Get-IntuneManagedDevicePlatformScripts -DisplayName "PC01"
 	Returns the scripts applied on this particular device
 #>
