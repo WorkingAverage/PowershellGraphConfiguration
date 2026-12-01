@@ -1,5 +1,4 @@
-function Get-IntuneManagedDevice {
-    <#
+<#
 .SYNOPSIS
     Retrieve one or multiples devices managed by Intune using Intune ID or Name. It can also retrieve all devices.
 .PARAMETER ComputerName
@@ -32,6 +31,7 @@ function Get-IntuneManagedDevice {
 .EXAMPLE
     Get-IntuneManagedDevice -All
 #>
+function Get-IntuneManagedDevice {
     [CmdletBinding()]
     param (
         [Parameter()][string[]]$ComputerName,
